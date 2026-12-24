@@ -1,1 +1,8 @@
-
+{
+  "version": "3.0.0",
+  "mandatory": false,
+  "download_url": "https://github.com/Dehasa/civilflow-updates/releases/download/v.3.0.0/CivilFlow.Studio.v3.0.exe",
+  "sha256": "0560F3220EC41CF337873D4DADBDA8E60D83E8511B3B9789FA54B51C11CB58D",
+  "notes_tr": "Yol Takibi (Enkesit/Plan/Boykesit senkronu), Tip Kesit önizleme ve çoklu proje iyileştirmeleri.",
+  "notes_en": "Road Tracking (synchronized cross-section/plan/profile), Assembly preview and multi-project improvements."
+}
