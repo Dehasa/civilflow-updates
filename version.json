@@ -1,8 +1,8 @@
 {
-    "version":  "3.0.1",
-    "downloadUrl":  "https://github.com/Dehasa/civilflow-studio-updates/releases/download/v3.0.1/CivilFlow%20Studio_v3.0.1.exe",
-    "sha256":  "798CA48883D39BD48B11DAE435ADB70C3E9ED4B19B1A1A6682DC33B12FAC7E74",
+    "version":  "3.0.2",
+    "downloadUrl":  "https://github.com/Dehasa/civilflow-studio-updates/releases/download/v3.0.2/CivilFlow%20Studio_v3.0.2.exe",
+    "sha256":  "94576E45388EDFC52993596FB59EC3F32DEB8AF3AA7E1746AB0A439FEC45F6E8",
     "releaseDate":  "2026-12-25",
-    "releaseNotes":  "CivilFlow Studio_v3.0.1 (v3.0.1) guncellemesi.",
+    "releaseNotes":  "CivilFlow Studio_v3.0.2 (v3.0.2) guncellemesi.",
     "mandatory":  false
 }
