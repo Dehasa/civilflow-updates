@@ -1,8 +1,8 @@
 {
     "version":  "3.0.2",
     "downloadUrl":  "https://github.com/Dehasa/civilflow-updates/releases/download/v3.0.2/CivilFlow.Studio_v3.0.2.exe",
-    "sha256":  "9CC251CA083B3B370C22D9AD9340EF1908D88D16158CB00C694317AA07037AE8",
-    "releaseDate":  "2026-12-25",
+    "sha256":  "61D046675FF80D1545994C6B566C4D6C7DE8079473E1726D8957E991BAD91E25",
+    "releaseDate":  "2026-12-26",
     "releaseNotes":  "CivilFlow Studio_v3.0.2 (v3.0.2) guncellemesi.",
     "mandatory":  false
 }
